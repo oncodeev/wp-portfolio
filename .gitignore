@@ -1,3 +1,63 @@
+# # ------Project-Specific Exceptions---------
+
+# # Project 1: Tabily Furniture Studio
+tabily/logs/*
+tabily/conf/*
+tabily/app/sql/
+tabily/app/public/*
+
+!tabily/app/public/wp-config.php
+!tabily/app/public/wp-content/
+
+tabily/app/public/wp-content/index.php
+tabily/app/public/wp-content/uploads
+tabily/app/public/wp-content/updraft
+
+!tabily/app/public/wp-content/themes/*/
+tabily/app/public/wp-content/themes/*/**
+
+!tabily/app/public/wp-content/plugins/*/
+tabily/app/public/wp-content/plugins/*/**
+
+
+
+#----------------------------------------------------------
+# Generic .gitignore template to ignore everything
+# # Ignore everything
+# *
+
+# # General exceptions
+# !.gitignore
+# !README.md
+# !LICENSE
+
+# # ------Project-Specific Exceptions---------
+
+# # Project 1: Tabily Furniture Studio
+# # Add these folders
+# !tabily/
+# !tabily/database/*
+
+# !tabily/README-Tabily.md
+
+# !tabily/app/
+# !tabily/app/public/
+# !tabily/app/public/wp-config.php
+# !tabily/app/public/wp-content/
+# !tabily/app/public/wp-content/themes/
+# !tabily/app/public/wp-content/plugins/
+# # Ignore all files inside this folder
+# tabily/app/public/wp-content/themes/*/** 
+# tabily/app/public/wp-content/plugins/*/**
+# # But keep the folder names within them
+# !tabily/app/public/wp-content/themes/*/
+# !tabily/app/public/wp-content/plugins/*/
+
+
+
+
+
+
 # Wordpress - ignore core, configuration, examples, uploads and logs.
 # https://github.com/github/gitignore/blob/main/WordPress.gitignore
 
@@ -5,35 +65,37 @@
 #
 # Note: if you want to stage/commit WP core files
 # you can delete this whole section/until Configuration.
-/wp-admin/
-/wp-content/index.php
-/wp-content/languages
-/wp-content/plugins/index.php
-/wp-content/themes/index.php
-/wp-includes/
-/index.php
-/license.txt
-/readme.html
-/wp-*.php
-/xmlrpc.php
+
+
+# /wp-admin/
+# /wp-content/index.php
+# /wp-content/languages
+# /wp-content/plugins/index.php
+# /wp-content/themes/index.php
+# /wp-includes/
+# /index.php
+# /license.txt
+# /readme.html
+# /wp-*.php
+# /xmlrpc.php
 
 # Configuration
-wp-config.php
+# wp-config.php
 
 # Example themes
-/wp-content/themes/twenty*/
+# /wp-content/themes/twenty*/
 
 # Example plugin
-/wp-content/plugins/hello.php
+# /wp-content/plugins/hello.php
 
 # Uploads
-/wp-content/uploads/
+# /wp-content/uploads/
 
 # Log files
-*.log
+# *.log
 
 # htaccess
-/.htaccess
+# /.htaccess
 
 # All plugins
 #
