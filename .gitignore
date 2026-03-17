@@ -19,6 +19,29 @@ tabily/app/public/wp-content/themes/*/**
 !tabily/app/public/wp-content/plugins/*/
 tabily/app/public/wp-content/plugins/*/**
 
+tabily/app/public/wp-content/woostify-stylesheet/*
+
+
+# # Project 2: BlueWave-Travel 
+bluewave-travel/logs/*
+bluewave-travel/conf/*
+bluewave-travel/app/sql/
+bluewave-travel/app/public/*
+
+!bluewave-travel/app/public/wp-config.php
+!bluewave-travel/app/public/wp-content/
+
+bluewave-travel/app/public/wp-content/index.php
+bluewave-travel/app/public/wp-content/uploads
+bluewave-travel/app/public/wp-content/updraft
+
+!bluewave-travel/app/public/wp-content/themes/*/
+bluewave-travel/app/public/wp-content/themes/*/**
+
+!bluewave-travel/app/public/wp-content/plugins/*/
+bluewave-travel/app/public/wp-content/plugins/*/**
+
+bluewave-travel/app/public/wp-content/woostify-stylesheet/*
 
 
 #----------------------------------------------------------
